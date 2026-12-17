@@ -1,2 +1,1 @@
-# amber-reef-hub
-Tiny toolkit for side projects
+# provider-template
