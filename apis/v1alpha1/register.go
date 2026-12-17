@@ -25,7 +25,7 @@ import (
 
 // Package type metadata.
 const (
-	Group   = "template.crossplane-book.io"
+	Group   = "template.crossplanebook.io"
 	Version = "v1alpha1"
 )
 
